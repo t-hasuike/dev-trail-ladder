@@ -48,4 +48,4 @@
 
 ラダーの 5 軸（Technology、System、People、Process、Influence）は、[Engineering Ladders](https://www.engineeringladders.com/)（[jorgef/engineeringladders](https://github.com/jorgef/engineeringladders)、Apache-2.0）を元にしています。軸と段の名前は元のままで、説明は日本語での要約です。
 
-この資料自体のライセンスは、まだ決めていません。
+この資料も、参照元に合わせて Apache License 2.0 で公開します。全文は [LICENSE](LICENSE) にあります。
