@@ -1,0 +1,448 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 4070" width="1100" height="4070" font-family="'Hiragino Sans','Noto Sans JP','Noto Sans CJK JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="1100" height="4070" fill="#ffffff"/>
+<text x="60" y="44" dy=".35em" text-anchor="start" font-size="22" font-weight="700" fill="#111827">ロードマップ: 事業と技術をつなぐ役へ</text>
+<text x="60" y="74" dy=".35em" text-anchor="start" font-size="13" font-weight="400" fill="#111827">1 つの案件の中で使う順に、上から下へ並べている。学ぶ順ではない。</text>
+<rect x="60" y="93" width="34" height="22" rx="5" fill="#1d4ed8"/>
+<text x="102" y="104" dy=".35em" text-anchor="start" font-size="12.5" font-weight="400" fill="#111827">局面</text>
+<rect x="160" y="93" width="34" height="22" rx="5" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="202" y="104" dy=".35em" text-anchor="start" font-size="12.5" font-weight="400" fill="#111827">場面</text>
+<rect x="260" y="93" width="34" height="22" rx="5" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="302" y="104" dy=".35em" text-anchor="start" font-size="12.5" font-weight="400" fill="#111827">手法と指標</text>
+<path d="M416 102 L423 113 L430 102 Z" fill="#2563eb"/>
+<line x1="423" y1="93" x2="423" y2="104" stroke="#2563eb" stroke-width="4"/>
+<text x="440" y="104" dy=".35em" text-anchor="start" font-size="12.5" font-weight="400" fill="#111827">矢印の順に進む</text>
+<rect x="570" y="93" width="34" height="22" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="612" y="104" dy=".35em" text-anchor="start" font-size="12.5" font-weight="400" fill="#111827">枠の中は、どれからでもよい</text>
+<rect x="88" y="236" width="924" height="218" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="104" y="254" dy=".35em" text-anchor="start" font-size="12.5" font-weight="700" fill="#1d4ed8">同時並行（どれからでもよい）</text>
+<rect x="88" y="488" width="924" height="218" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="104" y="506" dy=".35em" text-anchor="start" font-size="12.5" font-weight="700" fill="#1d4ed8">同時並行（どれからでもよい）</text>
+<rect x="88" y="1452" width="924" height="314" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="104" y="1470" dy=".35em" text-anchor="start" font-size="12.5" font-weight="700" fill="#1d4ed8">同時並行（どれからでもよい）</text>
+<rect x="88" y="1916" width="924" height="218" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="104" y="1934" dy=".35em" text-anchor="start" font-size="12.5" font-weight="700" fill="#1d4ed8">同時並行（どれからでもよい）</text>
+<rect x="88" y="2572" width="924" height="314" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="104" y="2590" dy=".35em" text-anchor="start" font-size="12.5" font-weight="700" fill="#1d4ed8">同時並行（どれからでもよい）</text>
+<rect x="88" y="3036" width="924" height="314" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="104" y="3054" dy=".35em" text-anchor="start" font-size="12.5" font-weight="700" fill="#1d4ed8">同時並行（どれからでもよい）</text>
+<rect x="88" y="3596" width="924" height="218" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="104" y="3614" dy=".35em" text-anchor="start" font-size="12.5" font-weight="700" fill="#1d4ed8">同時並行（どれからでもよい）</text>
+<line x1="418" y1="304" x2="358" y2="285" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="304" x2="358" y2="323" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="304" x2="742" y2="285" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="304" x2="742" y2="323" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="202" x2="550" y2="271" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 267 L550 279 L559 267 Z" fill="#2563eb"/>
+<line x1="418" y1="400" x2="358" y2="381" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="400" x2="358" y2="419" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="400" x2="742" y2="381" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="400" x2="742" y2="419" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="328" x2="550" y2="376" stroke="#2563eb" stroke-width="4"/>
+<line x1="418" y1="556" x2="358" y2="537" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="556" x2="358" y2="575" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="556" x2="742" y2="537" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="556" x2="742" y2="575" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="424" x2="550" y2="523" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 519 L550 531 L559 519 Z" fill="#2563eb"/>
+<line x1="418" y1="652" x2="358" y2="633" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="652" x2="358" y2="671" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="652" x2="742" y2="633" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="652" x2="742" y2="671" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="580" x2="550" y2="628" stroke="#2563eb" stroke-width="4"/>
+<line x1="550" y1="676" x2="550" y2="761" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 757 L550 769 L559 757 Z" fill="#2563eb"/>
+<line x1="418" y1="894" x2="358" y2="875" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="894" x2="358" y2="913" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="894" x2="742" y2="894" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="822" x2="550" y2="861" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 857 L550 869 L559 857 Z" fill="#2563eb"/>
+<line x1="418" y1="990" x2="358" y2="971" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="990" x2="358" y2="1009" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="990" x2="742" y2="971" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="990" x2="742" y2="1009" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="918" x2="550" y2="957" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 953 L550 965 L559 953 Z" fill="#2563eb"/>
+<line x1="418" y1="1086" x2="358" y2="1067" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="1086" x2="358" y2="1105" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="1086" x2="742" y2="1067" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="1086" x2="742" y2="1105" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="1014" x2="550" y2="1053" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 1049 L550 1061 L559 1049 Z" fill="#2563eb"/>
+<line x1="418" y1="1182" x2="358" y2="1163" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="1182" x2="358" y2="1201" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="1182" x2="742" y2="1163" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="1182" x2="742" y2="1201" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="1110" x2="550" y2="1149" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 1145 L550 1157 L559 1145 Z" fill="#2563eb"/>
+<line x1="550" y1="1206" x2="550" y2="1261" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 1257 L550 1269 L559 1257 Z" fill="#2563eb"/>
+<line x1="418" y1="1394" x2="358" y2="1375" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="1394" x2="358" y2="1413" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="1394" x2="742" y2="1394" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="1322" x2="550" y2="1361" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 1357 L550 1369 L559 1357 Z" fill="#2563eb"/>
+<line x1="418" y1="1520" x2="358" y2="1501" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="1520" x2="358" y2="1539" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="1520" x2="742" y2="1501" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="1520" x2="742" y2="1539" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="1418" x2="550" y2="1487" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 1483 L550 1495 L559 1483 Z" fill="#2563eb"/>
+<line x1="418" y1="1616" x2="358" y2="1597" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="1616" x2="358" y2="1635" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="1616" x2="742" y2="1616" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="1544" x2="550" y2="1592" stroke="#2563eb" stroke-width="4"/>
+<line x1="418" y1="1712" x2="358" y2="1712" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="1712" x2="742" y2="1693" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="1712" x2="742" y2="1731" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="1640" x2="550" y2="1688" stroke="#2563eb" stroke-width="4"/>
+<line x1="550" y1="1736" x2="550" y2="1821" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 1817 L550 1829 L559 1817 Z" fill="#2563eb"/>
+<line x1="418" y1="1984" x2="358" y2="1965" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="1984" x2="358" y2="2003" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="1984" x2="742" y2="1984" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="1882" x2="550" y2="1951" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 1947 L550 1959 L559 1947 Z" fill="#2563eb"/>
+<line x1="418" y1="2080" x2="358" y2="2080" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="2080" x2="742" y2="2061" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="2080" x2="742" y2="2099" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="2008" x2="550" y2="2056" stroke="#2563eb" stroke-width="4"/>
+<line x1="418" y1="2206" x2="358" y2="2187" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="2206" x2="358" y2="2225" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="2206" x2="742" y2="2206" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="2104" x2="550" y2="2173" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 2169 L550 2181 L559 2169 Z" fill="#2563eb"/>
+<line x1="418" y1="2302" x2="358" y2="2302" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="2302" x2="742" y2="2283" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="2302" x2="742" y2="2321" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="2230" x2="550" y2="2269" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 2265 L550 2277 L559 2265 Z" fill="#2563eb"/>
+<line x1="550" y1="2326" x2="550" y2="2381" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 2377 L550 2389 L559 2377 Z" fill="#2563eb"/>
+<line x1="418" y1="2514" x2="358" y2="2495" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="2514" x2="358" y2="2533" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="2514" x2="742" y2="2495" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="2514" x2="742" y2="2533" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="2442" x2="550" y2="2481" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 2477 L550 2489 L559 2477 Z" fill="#2563eb"/>
+<line x1="418" y1="2640" x2="358" y2="2621" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="2640" x2="358" y2="2659" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="2640" x2="742" y2="2621" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="2640" x2="742" y2="2659" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="2538" x2="550" y2="2607" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 2603 L550 2615 L559 2603 Z" fill="#2563eb"/>
+<line x1="418" y1="2736" x2="358" y2="2717" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="2736" x2="358" y2="2755" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="2736" x2="742" y2="2717" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="2736" x2="742" y2="2755" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="2664" x2="550" y2="2712" stroke="#2563eb" stroke-width="4"/>
+<line x1="418" y1="2832" x2="358" y2="2832" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="2832" x2="742" y2="2813" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="2832" x2="742" y2="2851" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="2760" x2="550" y2="2808" stroke="#2563eb" stroke-width="4"/>
+<line x1="550" y1="2856" x2="550" y2="2941" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 2937 L550 2949 L559 2937 Z" fill="#2563eb"/>
+<line x1="418" y1="3104" x2="358" y2="3085" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="3104" x2="358" y2="3123" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="3104" x2="742" y2="3085" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="3104" x2="742" y2="3123" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="3002" x2="550" y2="3071" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 3067 L550 3079 L559 3067 Z" fill="#2563eb"/>
+<line x1="418" y1="3200" x2="358" y2="3200" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="3200" x2="742" y2="3181" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="3200" x2="742" y2="3219" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="3128" x2="550" y2="3176" stroke="#2563eb" stroke-width="4"/>
+<line x1="418" y1="3296" x2="358" y2="3277" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="3296" x2="358" y2="3315" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="3296" x2="742" y2="3296" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="3224" x2="550" y2="3272" stroke="#2563eb" stroke-width="4"/>
+<line x1="418" y1="3422" x2="358" y2="3422" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="3422" x2="742" y2="3403" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="3422" x2="742" y2="3441" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="3320" x2="550" y2="3389" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 3385 L550 3397 L559 3385 Z" fill="#2563eb"/>
+<line x1="550" y1="3446" x2="550" y2="3510" stroke="#2563eb" stroke-width="4" stroke-dasharray="6 8"/>
+<line x1="418" y1="3664" x2="358" y2="3645" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="3664" x2="358" y2="3683" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="3664" x2="742" y2="3664" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="3562" x2="550" y2="3631" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 3627 L550 3639 L559 3627 Z" fill="#2563eb"/>
+<line x1="418" y1="3760" x2="358" y2="3741" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="3760" x2="358" y2="3779" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="3760" x2="742" y2="3741" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="3760" x2="742" y2="3779" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="3688" x2="550" y2="3736" stroke="#2563eb" stroke-width="4"/>
+<line x1="418" y1="3886" x2="358" y2="3867" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="418" y1="3886" x2="358" y2="3905" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="3886" x2="742" y2="3886" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="3784" x2="550" y2="3853" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 3849 L550 3861 L559 3849 Z" fill="#2563eb"/>
+<line x1="418" y1="3982" x2="358" y2="3982" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="3982" x2="742" y2="3963" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="682" y1="3982" x2="742" y2="4001" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<line x1="550" y1="3910" x2="550" y2="3949" stroke="#2563eb" stroke-width="4"/>
+<path d="M541 3945 L550 3957 L559 3945 Z" fill="#2563eb"/>
+<rect x="360" y="150" width="380" height="52" rx="10" fill="#1d4ed8"/>
+<text x="550" y="176" dy=".35em" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">局面 1: 現状をつかむ</text>
+<rect x="108" y="270" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="285" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">インタビュー</text>
+<rect x="108" y="308" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="323" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">ジョブ理論（JTBD）</text>
+<rect x="742" y="270" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="285" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">問い合わせの分析</text>
+<rect x="742" y="308" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="323" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">カスタマージャーニーマップ</text>
+<rect x="418" y="280" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="304" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">利用者を知る</text>
+<rect x="108" y="366" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="381" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">業務フロー図</text>
+<rect x="108" y="404" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="419" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">バリューストリームマッピング</text>
+<rect x="742" y="366" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="381" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">イベントストーミング</text>
+<rect x="742" y="404" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="419" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">ユーザーストーリーマッピング</text>
+<rect x="418" y="376" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="400" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">業務の流れを読む</text>
+<rect x="108" y="522" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="537" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">損益計算書（売上、原価、粗利）</text>
+<rect x="108" y="560" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="575" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">顧客獲得費用と顧客生涯価値</text>
+<rect x="742" y="522" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="537" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">KPI ツリー</text>
+<rect x="742" y="560" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="575" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">ビジネスモデルキャンバス</text>
+<rect x="418" y="532" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="556" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">事業の数字を読む</text>
+<rect x="108" y="618" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="633" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">構成図（C4 モデル）</text>
+<rect x="108" y="656" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="671" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">依存関係の洗い出し</text>
+<rect x="742" y="618" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="633" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">技術的負債の棚卸し</text>
+<rect x="742" y="656" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="671" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">ログとメトリクスの読み取り</text>
+<rect x="418" y="628" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="652" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">システムを読む</text>
+<rect x="360" y="770" width="380" height="52" rx="10" fill="#1d4ed8"/>
+<text x="550" y="796" dy=".35em" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">局面 2: 方向と範囲を決める</text>
+<rect x="108" y="860" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="875" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">OKR</text>
+<rect x="108" y="898" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="913" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">北極星指標（North Star Metric）</text>
+<rect x="742" y="879" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="894" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">成功指標の定義</text>
+<rect x="418" y="870" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="894" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">目標を置く</text>
+<rect x="108" y="956" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="971" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">RICE</text>
+<rect x="108" y="994" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="1009" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">MoSCoW</text>
+<rect x="742" y="956" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="971" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">狩野モデル</text>
+<rect x="742" y="994" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="1009" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">費用対効果と機会費用</text>
+<rect x="418" y="966" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="990" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">優先順位をつける</text>
+<rect x="108" y="1052" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="1067" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">非目標の明示</text>
+<rect x="108" y="1090" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="1105" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">MVP（最小限の製品）</text>
+<rect x="742" y="1052" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="1067" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">受け入れ基準</text>
+<rect x="742" y="1090" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="1105" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">トレードオフ分析</text>
+<rect x="418" y="1062" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="1086" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">スコープを切る</text>
+<rect x="108" y="1148" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="1163" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">作るか買うか（Build vs Buy）</text>
+<rect x="108" y="1186" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="1201" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">総保有コスト（TCO）</text>
+<rect x="742" y="1148" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="1163" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">技術選定の評価軸</text>
+<rect x="742" y="1186" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="1201" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">ADR（設計判断の記録）</text>
+<rect x="418" y="1158" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="1182" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">技術を選ぶ</text>
+<rect x="360" y="1270" width="380" height="52" rx="10" fill="#1d4ed8"/>
+<text x="550" y="1296" dy=".35em" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">局面 3: 計画に落とす</text>
+<rect x="108" y="1360" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="1375" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">Now / Next / Later</text>
+<rect x="108" y="1398" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="1413" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">マイルストーン</text>
+<rect x="742" y="1379" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="1394" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">依存関係とクリティカルパス</text>
+<rect x="418" y="1370" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="1394" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">道筋を引く</text>
+<rect x="108" y="1486" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="1501" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">三点見積もり</text>
+<rect x="108" y="1524" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="1539" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">CAPEX と OPEX の区別</text>
+<rect x="742" y="1486" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="1501" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">損益分岐点</text>
+<rect x="742" y="1524" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="1539" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">予算計画</text>
+<rect x="418" y="1496" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="1520" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">見積もりと予算</text>
+<rect x="108" y="1582" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="1597" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">RACI / DACI</text>
+<rect x="108" y="1620" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="1635" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">チームトポロジー</text>
+<rect x="742" y="1601" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="1616" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">外部委託の契約形態と SLA</text>
+<rect x="418" y="1592" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="1616" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">体制を組む</text>
+<rect x="108" y="1697" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="1712" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">リスク登録簿（確率と影響度）</text>
+<rect x="742" y="1678" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="1693" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">プレモーテム</text>
+<rect x="742" y="1716" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="1731" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">事業継続計画（BCP）</text>
+<rect x="418" y="1688" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="1712" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">リスクに備える</text>
+<rect x="360" y="1830" width="380" height="52" rx="10" fill="#1d4ed8"/>
+<text x="550" y="1856" dy=".35em" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">局面 4: 合意をつくる</text>
+<rect x="108" y="1950" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="1965" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">ステークホルダーマップ</text>
+<rect x="108" y="1988" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="2003" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">期待値の調整</text>
+<rect x="742" y="1969" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="1984" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">交渉</text>
+<rect x="418" y="1960" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="1984" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">関係者を動かす</text>
+<rect x="108" y="2065" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="2080" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">個人情報の保護</text>
+<rect x="742" y="2046" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="2061" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">契約条件と責任範囲</text>
+<rect x="742" y="2084" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="2099" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">利用規約と法改正への対応</text>
+<rect x="418" y="2056" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="2080" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">法と契約を確かめる</text>
+<rect x="108" y="2172" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="2187" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">結論先行（ピラミッド原則）</text>
+<rect x="108" y="2210" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="2225" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">1 ページの提案書</text>
+<rect x="742" y="2191" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="2206" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">稟議と決裁の起案</text>
+<rect x="418" y="2182" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="2206" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">伝える</text>
+<rect x="108" y="2287" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="2302" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">選択肢と得失の提示</text>
+<rect x="742" y="2268" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="2283" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">意思決定の記録</text>
+<rect x="742" y="2306" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="2321" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">決定の期限と担当の明示</text>
+<rect x="418" y="2278" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="2302" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">決めてもらう</text>
+<rect x="360" y="2390" width="380" height="52" rx="10" fill="#1d4ed8"/>
+<text x="550" y="2416" dy=".35em" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">局面 5: 作って届ける</text>
+<rect x="108" y="2480" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="2495" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">スクラム、カンバン</text>
+<rect x="108" y="2518" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="2533" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">OODA</text>
+<rect x="742" y="2480" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="2495" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">フィーチャーフラグ</text>
+<rect x="742" y="2518" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="2533" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">段階的リリース</text>
+<rect x="418" y="2490" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="2514" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">進め方を決める</text>
+<rect x="108" y="2606" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="2621" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">テスト戦略（テストピラミッド）</text>
+<rect x="108" y="2644" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="2659" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">コードレビュー</text>
+<rect x="742" y="2606" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="2621" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">CI / CD</text>
+<rect x="742" y="2644" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="2659" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">リリース判定の基準</text>
+<rect x="418" y="2616" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="2640" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">品質を保つ</text>
+<rect x="108" y="2702" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="2717" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">脅威モデリング（STRIDE）</text>
+<rect x="108" y="2740" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="2755" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">OWASP Top 10</text>
+<rect x="742" y="2702" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="2717" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">認可の設計</text>
+<rect x="742" y="2740" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="2755" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">依存部品の管理（SBOM）</text>
+<rect x="418" y="2712" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="2736" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">安全に作る</text>
+<rect x="108" y="2817" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="2832" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">指示書と規則の設計</text>
+<rect x="742" y="2798" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="2813" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">出力の検証と根拠の確認</text>
+<rect x="742" y="2836" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="2851" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">人が握る操作の線引き</text>
+<rect x="418" y="2808" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="2832" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">AI を使う</text>
+<rect x="360" y="2950" width="380" height="52" rx="10" fill="#1d4ed8"/>
+<text x="550" y="2976" dy=".35em" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">局面 6: 運用し、測る</text>
+<rect x="108" y="3070" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="3085" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">SLI、SLO、エラーバジェット</text>
+<rect x="108" y="3108" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="3123" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">監視とアラート</text>
+<rect x="742" y="3070" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="3085" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">インシデント対応</text>
+<rect x="742" y="3108" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="3123" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">ポストモーテム</text>
+<rect x="418" y="3080" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="3104" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">信頼性を測る</text>
+<rect x="108" y="3185" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="3200" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">DORA の 4 指標</text>
+<rect x="742" y="3166" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="3181" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">デプロイ頻度、変更のリードタイム</text>
+<rect x="742" y="3204" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="3219" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">変更失敗率、復旧時間</text>
+<rect x="418" y="3176" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="3200" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">開発の速さと安定を測る</text>
+<rect x="108" y="3262" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="3277" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">FinOps</text>
+<rect x="108" y="3300" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="3315" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">単位あたりのコスト</text>
+<rect x="742" y="3281" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="3296" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">クラウド費用の配賦とタグ付け</text>
+<rect x="418" y="3272" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="3296" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">費用を測る</text>
+<rect x="108" y="3407" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="3422" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">A/B テスト</text>
+<rect x="742" y="3388" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="3403" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">ファネル分析、コホート分析</text>
+<rect x="742" y="3426" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="3441" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">投資対効果の事後検証</text>
+<rect x="418" y="3398" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="3422" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">事業への効果を確かめる</text>
+<rect x="360" y="3510" width="380" height="52" rx="10" fill="#1d4ed8"/>
+<text x="550" y="3536" dy=".35em" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">局面 7: 人と組織を育てる（1〜6 と並行）</text>
+<rect x="108" y="3630" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="3645" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">ADR、手順書（ランブック）</text>
+<rect x="108" y="3668" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="3683" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">ふりかえり（KPT）</text>
+<rect x="742" y="3649" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="3664" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">AI に持たせる規則</text>
+<rect x="418" y="3640" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="3664" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">知識を残す</text>
+<rect x="108" y="3726" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="3741" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">1on1</text>
+<rect x="108" y="3764" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="3779" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">フィードバック（SBI）</text>
+<rect x="742" y="3726" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="3741" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">メンタリング</text>
+<rect x="742" y="3764" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="3779" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">キャリアラダー</text>
+<rect x="418" y="3736" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="3760" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">育てる</text>
+<rect x="108" y="3852" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="3867" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">構造化面接</text>
+<rect x="108" y="3890" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="3905" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">評価基準の設計</text>
+<rect x="742" y="3871" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="3886" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">オンボーディング</text>
+<rect x="418" y="3862" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="3886" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">採用と評価に関わる</text>
+<rect x="108" y="3967" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="233" y="3982" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">コンウェイの法則</text>
+<rect x="742" y="3948" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="3963" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">チームトポロジー</text>
+<rect x="742" y="3986" width="250" height="30" rx="6" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="867" y="4001" dy=".35em" text-anchor="middle" font-size="12.5" font-weight="400" fill="#111827">権限委譲</text>
+<rect x="418" y="3958" width="264" height="48" rx="8" fill="#fde047" stroke="#111827" stroke-width="1.5"/>
+<text x="550" y="3982" dy=".35em" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">組織を設計する</text>
+</svg>
